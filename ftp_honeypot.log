@@ -1,0 +1,21 @@
+2025-11-14 03:42:02-0500 [-] Log opened.
+2025-11-14 03:42:02-0500 [-] SimpleFTPFactory starting on 2121
+2025-11-14 03:42:02-0500 [-] Starting factory <__main__.SimpleFTPFactory object at 0x7ffb28253a10>
+2025-11-14 04:07:49-0500 [__main__.SimpleFTPFactory] FTP NEW Connection - Client IP: 127.0.0.1, Port: 45110
+2025-11-14 04:09:05-0500 [-] Received SIGINT, shutting down.
+2025-11-14 04:09:05-0500 [SimpleFTPProtocol,0,127.0.0.1] Connection lost
+2025-11-14 04:09:05-0500 [__main__.SimpleFTPFactory] (TCP Port 2121 Closed)
+2025-11-14 04:09:05-0500 [-] Stopping factory <__main__.SimpleFTPFactory object at 0x7ffb28253a10>
+2025-11-14 04:09:05-0500 [-] Main loop terminated.
+[2025-11-14 04:27:12] Connection from ('127.0.0.1', 51844), USER: USER kali
+[2025-11-14 04:27:18] Password attempt: PASS kaliroot
+[2025-11-14 04:27:18] Command executed: SYST
+[2025-11-14 04:27:18] Command executed: FEAT
+[2025-11-14 04:32:40] Connection from ('127.0.0.1', 41150), USER: USER kali
+[2025-11-14 04:32:42] Password attempt: PASS 12345
+[2025-11-14 04:32:42] Command executed: SYST
+[2025-11-14 04:32:42] Command executed: FEAT
+[2025-11-14 04:40:20] Connection from ('127.0.0.1', 35820), USER: USER kaliii
+[2025-11-14 04:40:44] Password attempt: PASS 123456
+[2025-11-14 04:40:44] Command executed: SYST
+[2025-11-14 04:40:44] Command executed: FEAT
